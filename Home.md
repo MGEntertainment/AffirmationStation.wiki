@@ -1,2 +1,1 @@
-Welcome to the AffirmationStation wiki!
-Comming soon!
+Wiki Comming soon!
